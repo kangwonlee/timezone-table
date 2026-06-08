@@ -12,6 +12,7 @@
   {"city": "Paris",     "timezone": "Europe/Paris"},
   {"city": "Berlin",    "timezone": "Europe/Berlin"},
   {"city": "Bucharest", "timezone": "Europe/Bucharest"},
+  {"city": "Patras",    "timezone": "Europe/Athens"},
   {"city": "Dubai",     "timezone": "Asia/Dubai"},
   {"city": "New Delhi", "timezone": "Asia/Kolkata"},
   {"city": "Singapore", "timezone": "Asia/Singapore"},
