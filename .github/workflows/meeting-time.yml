@@ -24,7 +24,7 @@ on:
       timezone:
         description: 'Original IANA timezone (e.g. Europe/Paris)'
         required: true
-        default: 'Europe/Paris'
+        default: 'Europe/Rome'
       duration:
         description: 'Duration in minutes'
         required: true
